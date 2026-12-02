@@ -234,5 +234,114 @@
     "barcode": "035368003653",
     "adapter": "schema",
     "label": "Cat Mate Voerautomaat C500"
+  },
+  {
+    "slug": "xiaomi-smart-pet-food-feeder-2",
+    "shop": "Proshop",
+    "url": "https://www.proshop.nl/Katten/Xiaomi-Smart-Pet-Food-Feeder-2-EU/3338693",
+    "sku": "3338693",
+    "barcode": "6941812796764",
+    "adapter": "schema",
+    "label": "Xiaomi Smart Pet Food Feeder 2 EU"
+  },
+  {
+    "slug": "xiaomi-smart-pet-food-feeder-2",
+    "shop": "TechPunt",
+    "url": "https://www.techpunt.nl/products/xiaomi-smart-pet-food-feeder-2",
+    "sku": "6941812796764",
+    "barcode": "6941812796764",
+    "adapter": "schema",
+    "label": "Xiaomi Smart Pet Food Feeder 2"
+  },
+  {
+    "slug": "xiaomi-smart-pet-food-feeder-2",
+    "shop": "Fietsweb.nl",
+    "url": "https://fietsweb.nl/products/xiaomi-smart-pet-food-feeder-2-automatische-voerautomaat-5l-2-5-kg-inhoud-led-display-met-weegfunctie-rvs-voerbak-noodstroom-op-aa-batterijen-app-bediening",
+    "sku": "16309463253341",
+    "barcode": "6941812796764",
+    "adapter": "schema",
+    "label": "Xiaomi smart pet food feeder 2 | automatische voerautomaat | 5l (2,5 kg) inhoud | led-display met weegfunctie | rvs voerbak | noodstroom op aa-batterijen | app-bediening"
+  },
+  {
+    "slug": "trixie-tx2",
+    "shop": "Zooplus",
+    "url": "https://www.zooplus.nl/shop/katten/voerbak/voerautomaten/trixie/101227?activeVariant=101227.0",
+    "sku": "101227.0",
+    "barcode": "4011905243726",
+    "adapter": "schema",
+    "label": "Trixie Voerautomaat TX2 2 x 300 ml - Trixie Voerautomaat TX2"
+  },
+  {
+    "slug": "trixie-tx2",
+    "shop": "Bitiba",
+    "url": "https://www.bitiba.nl/shop/katten/voerbak/voerautomaten/400338?activeVariant=400338.0",
+    "sku": "400338.0",
+    "barcode": "4011905243726",
+    "adapter": "schema",
+    "label": "Voerautomaat TX2 2 x 300 ml"
+  },
+  {
+    "slug": "trixie-tx2",
+    "shop": "Junai.nl",
+    "url": "https://www.junai.nl/voederautomaat-tx2.html",
+    "sku": "TRI/24372",
+    "barcode": "4011905243726",
+    "adapter": "microdata",
+    "label": "Trixie Voederautomaat TX2"
+  },
+  {
+    "slug": "trixie-tx2",
+    "shop": "Dierencompleet",
+    "url": "https://dierencompleet.nl/product/trixie-voerautomaat-tx2/",
+    "sku": "24372-TR",
+    "barcode": "4011905243726",
+    "adapter": "woocommerce",
+    "label": "Trixie voerautomaat TX2",
+    "post_id": "156281"
+  },
+  {
+    "slug": "surefeed-afsluitbare-voerbak",
+    "shop": "Zooplus",
+    "url": "https://www.zooplus.nl/shop/katten/voerbak/voerautomaten/surefeed/560369?activeVariant=560369.0",
+    "sku": "560369.0",
+    "barcode": "5060180391928",
+    "adapter": "schema",
+    "label": "SureFeed Luchtdichte Voerbak SureFeed Luchtdichte Voerbak 400 ml"
+  },
+  {
+    "slug": "surefeed-afsluitbare-voerbak",
+    "shop": "Bitiba",
+    "url": "https://www.bitiba.nl/shop/katten/voerbak/voerautomaten/746807?activeVariant=746807.0",
+    "sku": "746807.0",
+    "barcode": "5060180391928",
+    "adapter": "schema",
+    "label": "SureFeed Luchtdichte Voerbak Luchtdichte voerbak 400 ml"
+  },
+  {
+    "slug": "surefeed-afsluitbare-voerbak",
+    "shop": "Medpets",
+    "url": "https://www.medpets.nl/surefeed-afsluitbare-voerbak?sku=MP10248",
+    "sku": "MP10248",
+    "barcode": "5060180391928",
+    "adapter": "parts-medpets",
+    "label": "SureFeed Afsluitbare Voerbak"
+  },
+  {
+    "slug": "closer-pets-mibowl-cp500",
+    "shop": "Zooplus",
+    "url": "https://www.zooplus.nl/shop/katten/voerbak/voerautomaten/andere/1393488?activeVariant=1393488.0",
+    "sku": "1393488.0",
+    "barcode": "035368901003",
+    "adapter": "schema",
+    "label": "Closer Pets MiBowl Microchip Voerautomaat 350 ml"
+  },
+  {
+    "slug": "closer-pets-mibowl-cp500",
+    "shop": "Bitiba",
+    "url": "https://www.bitiba.nl/shop/katten/voerbak/voerautomaten/1393490?activeVariant=1393490.0",
+    "sku": "1393490.0",
+    "barcode": "035368901003",
+    "adapter": "schema",
+    "label": "Closer Pets MiBowl Microchip Voerautomaat 350 ml"
   }
 ]

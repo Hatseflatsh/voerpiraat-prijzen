@@ -5,6 +5,8 @@ import {pathToFileURL,fileURLToPath} from 'node:url';
 import {setTimeout as wait} from 'node:timers/promises';
 
 const shops={
+  'Intratuin':'www.intratuin.nl','District 70':'www.district70.eu',
+  'Dierenwinkel René van der Westen':'www.renevanderwesten.nl','Pips':'www.pips.nl',
   'Medpets':'www.medpets.nl','Pets Place':'www.petsplace.nl','PETKIT Nederland':'petkit.co.nl',
   'PETKIT Europe':'www.petkit-eu.com','Proshop':'www.proshop.nl','SB Supply':'www.sbsupply.nl',
   'CATLINK EU':'catlinkeu.com','Kattenluiken.nl':'www.kattenluiken.nl','Closer Pets EU':'closerpets.eu',
@@ -143,6 +145,8 @@ export async function refreshParts(data,{load,now=()=>new Date(),pause=0}){
   for(const p of data){
     if(!p.slug||!Array.isArray(p.offers))throw new Error('Ongeldig onderdelendossier');
     for(const o of p.offers){
+      // A verified retail quote can lack a machine-readable variant and seller.
+      if(o.match?.adapter==='manual')continue;
       const shop=o.shop,url=new URL(o.url);
       if(shops[shop]!==url.hostname||url.protocol!=='https:'||url.username||url.password||url.port)throw new Error('Onverwachte winkelbron');
       if(!queues.has(shop))queues.set(shop,new Map());

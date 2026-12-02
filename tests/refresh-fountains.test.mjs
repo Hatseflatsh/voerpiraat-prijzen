@@ -33,3 +33,27 @@ test('Bij een bronfout of oudere waarneming blijven prijs en tijd behouden',asyn
  await refreshFountains(catalog,[target],{load:async()=>html(),now:()=>new Date('2026-11-26T10:00:00Z')});
  assert.equal(p.offers[0].price_eur,31.29);assert.equal(p.offers[0].shipping_eur,null);assert.equal(p.offers[0].checked_at,'2026-11-26T10:00:00.000Z');
 });
+
+test('Kattenluiken vereist eigen product-ID, MPN en barcode tegelijk',()=>{
+ const url='https://www.kattenluiken.nl/seaside.html';
+ const t={slug,shop:'Kattenluiken.nl',url,mode:'kattenluiken',sku:'125257714',mpn:'PWW19-17100',gtin};
+ const p=make(),o={...p.offers[0],shop:t.shop,url,shop_sku:t.sku};
+ const page=(patch={})=>`<link rel="canonical" href="${url}"><script type="application/ld+json">${JSON.stringify({'@type':'Product',productID:t.sku,mpn:t.mpn,gtin13:gtin,offers:{url,priceCurrency:'EUR',price:59.99,availability:'InStock'},...patch})}</script>`;
+ assert.deepEqual(matchFountain(t,o,p,page()),{value:5999,stock:'in_stock'});
+ for(const patch of [{productID:'7'},{mpn:'other'},{gtin13:'035368003899'}])assert.equal(matchFountain(t,o,p,page(patch)),null);
+});
+test('Casper enkelproduct vereist eigen winkel, SKU, koptekst en één aanbod',()=>{
+ const url='https://casperdierenwinkel.nl/trixie-drinkfontein-flower-2-liter',name='Trixie Drinkfontein Flower 2 liter';
+ const t={slug,shop:'Dierenspeciaalzaak Casper',url,mode:'casper',sku:'T24446',matchLabel:name},p=make(),o={...p.offers[0],shop:t.shop,url,shop_sku:t.sku};
+ const offer={'@type':'Offer',priceCurrency:'EUR',price:24.99,availability:'InStock'};
+ const page=(patch={},heading=name)=>`<link rel="canonical" href="${url}"><h1>${heading}</h1><script type="application/ld+json">${JSON.stringify({'@type':'Product',name,sku:t.sku,offers:offer,...patch})}</script>`;
+ assert.deepEqual(matchFountain(t,o,p,page()),{value:2499,stock:'in_stock'});
+ for(const patch of [{name:'Filter'},{sku:'T24447'},{offers:[offer,offer]},{offers:{...offer,url:'https://example.com'}}])assert.equal(matchFountain(t,o,p,page(patch)),null);
+ assert.equal(matchFountain(t,o,p,page({},'Accessoires')),null);
+});
+test('Medpets vereist de opgegeven naam en dezelfde prijs in variant en koopaanbod',()=>{
+ const root='https://www.medpets.nl/trixie-drinkfontein-bloem',url=root+'?sku=MP35184',name='Trixie Drinkfontein Bloem - Wit/Grijs';
+ const t={slug,shop:'Medpets',url,mode:'medpets',sku:'MP35184',gtin,matchLabel:name};const p=make(),o={...p.offers[0],shop:t.shop,url,shop_sku:t.sku};
+ const page=(label=name,price=26.4)=>`<link rel="canonical" href="${root}"><script type="application/ld+json">${JSON.stringify({'@type':'Product',gtin13:gtin,offers:{url,priceCurrency:'EUR',price:26.4,availability:'InStock'}})}</script><script>window.variants = ${JSON.stringify([{active:true,sku:t.sku,name:label,stock:1,price}])};</script>`;
+ assert.deepEqual(matchFountain(t,o,p,page()),{value:2640,stock:'in_stock'});assert.equal(matchFountain(t,o,p,page('Reservefilter')),null);assert.equal(matchFountain(t,o,p,page(name,18)),null);
+});

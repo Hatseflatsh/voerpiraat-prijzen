@@ -491,6 +491,10 @@
       {
         "slug": "surefeed-microchip-voerbak-connect",
         "name": "Sure Petcare SureFeed Microchip Voerbak Connect"
+      },
+      {
+        "slug": "surefeed-afsluitbare-voerbak",
+        "name": "SureFeed Afsluitbare Voerbak"
       }
     ],
     "sources": [
@@ -501,6 +505,10 @@
       {
         "url": "https://www.kattenluiken.nl/rvs-bakjes-geschikt-voor-surefeed-voerbakken.html",
         "label": "Kattenluiken.nl · onderdeel en compatibiliteit"
+      },
+      {
+        "label": "Sure Petcare · roestvrijstalen bakjes voor de Afsluitbare Voerbak",
+        "url": "https://www.surepetcare.com/nl-nl/voerbak/afsluitbare-voerbak"
       }
     ],
     "offers": [
@@ -544,7 +552,8 @@
           "sku": "30098184"
         }
       }
-    ]
+    ],
+    "revised": "2026-12-02"
   },
   {
     "slug": "surefeed-halve-voerbakjes-roze",
@@ -1551,5 +1560,530 @@
         }
       }
     ]
+  },
+  {
+    "slug": "district-70-wabi-sabi-filters",
+    "name": "District 70 WABI SABI fonteinfilters",
+    "brand": "District 70",
+    "category": "Fonteinfilters",
+    "unit": "filter",
+    "plural": "filters",
+    "description": "De WABI SABI gebruikt een rond filter met een opening in het midden. Het filterelement met katoen en koolstof en de blauwe schuimlaag vangen onder meer haren en voerresten op. Een verpakking bevat drie vervangingssets.",
+    "note": "De fabrikant noemt ongeveer een maand voor het wisselen van een filter en geeft bij het onderhoud een bereik van 30 tot 45 dagen op. Spoel en week een nieuw filter voor gebruik.",
+    "interval_days": null,
+    "devices": [
+      {
+        "slug": "district-70-wabi-sabi-zwart",
+        "name": "District 70 WABI SABI zwart 1,75 l"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.district70.eu/products/wabi-sabi-filters",
+        "label": "District 70 · WABI SABI, drielaagse constructie en onderhoud"
+      },
+      {
+        "url": "https://www.intratuin.nl/district-70-drinkfontein-filter-wabi-sabi-3-stuks.html",
+        "label": "Intratuin · EAN en verpakking van drie"
+      }
+    ],
+    "offers": [
+      {
+        "shop": "Intratuin",
+        "url": "https://www.intratuin.nl/district-70-drinkfontein-filter-wabi-sabi-3-stuks.html",
+        "pack": 3,
+        "measure": 3,
+        "pack_label": "3 filters",
+        "price_eur": 13.99,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:09.320180+00:00",
+        "shipping_eur": 4.95,
+        "free_from_eur": 40,
+        "shipping_source": "https://www.intratuin.nl/klantenservice/faq-bezorging",
+        "min_order_eur": 15,
+        "shipping_note": "Voor overige bestellingen hanteert de webshop een bestelminimum van € 15. Eén set van € 13,99 blijft daaronder.",
+        "match": {
+          "adapter": "single",
+          "sku": "19241619",
+          "label": "District 70 drinkfontein filter Wabi Sabi 3 stuks",
+          "gtin": "8717202619054"
+        }
+      },
+      {
+        "shop": "District 70",
+        "url": "https://www.district70.eu/products/wabi-sabi-filters?variant=57131076256128",
+        "pack": 3,
+        "measure": 3,
+        "pack_label": "3 filters",
+        "price_eur": 13.95,
+        "stock": "out_of_stock",
+        "checked_at": "2026-12-02T07:56:08.644994+00:00",
+        "shipping_eur": 4.95,
+        "free_from_eur": 50.01,
+        "shipping_source": "https://www.district70.eu/pages/verzenden-retourneren",
+        "min_order_eur": 0,
+        "shipping_unknown_at_eur": 50,
+        "match": {
+          "adapter": "shopify",
+          "sku": "8924",
+          "label": "Default Title",
+          "gtin": "8717202619054",
+          "variant": "57131076256128"
+        }
+      },
+      {
+        "shop": "Dierenwinkel René van der Westen",
+        "url": "https://www.renevanderwesten.nl/shop/district70-waterfontein-wabi-sabi-filters/",
+        "pack": 3,
+        "measure": 3,
+        "pack_label": "3 filters",
+        "price_eur": 13.95,
+        "stock": "out_of_stock",
+        "checked_at": "2026-12-02T07:56:08.228201+00:00",
+        "shipping_eur": 5.95,
+        "free_from_eur": 50,
+        "shipping_source": "https://www.renevanderwesten.nl/klantenservice/verzenden-bezorgen/",
+        "min_order_eur": 0,
+        "shipping_unknown_at_eur": 15,
+        "shipping_tiers": [
+          {
+            "from_eur": 0,
+            "shipping_eur": 5.95
+          },
+          {
+            "from_eur": 15.01,
+            "shipping_eur": 3.95
+          },
+          {
+            "from_eur": 50,
+            "shipping_eur": 0
+          }
+        ],
+        "shipping_note": "Het tarief verandert zodra de bestelling boven € 15 uitkomt.",
+        "match": {
+          "adapter": "single",
+          "sku": "210000031791",
+          "label": "District70 Waterfontein Wabi Sabi Filters",
+          "gtin": "8717202619054"
+        }
+      }
+    ],
+    "revised": "2026-12-02"
+  },
+  {
+    "slug": "petsafe-drinkwell-schuimfilters",
+    "name": "PetSafe Drinkwell schuimvoorfilters",
+    "brand": "PetSafe",
+    "category": "Fonteinfilters",
+    "unit": "schuimfilter",
+    "plural": "schuimfilters",
+    "description": "Deze twee witte schuimfilters gaan om de pomp van de fontein. Het grove schuim vangt haren en grotere deeltjes op voordat ze de pomp bereiken. De vierkante opening past over de pompbehuizing.",
+    "note": "PetSafe adviseert de schuimfilter iedere vier tot zes weken te vervangen. De fonteinen hebben daarnaast een afzonderlijk koolstoffilter.",
+    "interval_days": null,
+    "devices": [
+      {
+        "slug": "petsafe-drinkwell-pagoda-blauw",
+        "name": "PetSafe Drinkwell Pagoda blauw 2 l"
+      },
+      {
+        "slug": "petsafe-seaside-rvs-18l",
+        "name": "PetSafe Seaside RVS 1,8 l"
+      },
+      {
+        "slug": "petsafe-drinkwell-360-rvs-38l",
+        "name": "PetSafe Drinkwell 360 RVS 3,8 liter"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.petsafe.com/nl/p/drinkwell-vervangende-foam-filters/PAC19-14089/",
+        "label": "PetSafe · modelnummers, pakinhoud en vervanginterval"
+      },
+      {
+        "url": "https://www.staywell.nl/petsafe-foam-filter-voor-drinkfontein.html",
+        "label": "Staywell · koppeling met PAGODA-BL-EU-19, PWW19-17100 en D360SS-EU-45"
+      }
+    ],
+    "offers": [
+      {
+        "shop": "PetSafe Nederland",
+        "url": "https://www.petsafe.com/nl/p/drinkwell-vervangende-foam-filters/PAC19-14089/",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 schuimfilters",
+        "price_eur": 6.99,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:08.667504+00:00",
+        "min_order_eur": 0,
+        "shipping_eur": 7.99,
+        "free_from_eur": 90.01,
+        "shipping_source": "https://www.petsafe.com/nl/support/policies-and-terms/shipping-policy/",
+        "shipping_unknown_at_eur": 90,
+        "match": {
+          "adapter": "manufacturer-sku",
+          "sku": "PAC19-14089",
+          "label": "Drinkwell® Ceramic & 360 Stainless Steel Replacement Foam Filters (2-Pack)"
+        }
+      },
+      {
+        "shop": "Petsonline",
+        "url": "https://www.petsonline.nl/nl/petsafe-schuimfilter-voor-drinkwell-drinkfontein.html",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 schuimfilters",
+        "price_eur": 7.99,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:08.984462+00:00",
+        "min_order_eur": 0,
+        "shipping_eur": 5.95,
+        "free_from_eur": 59.01,
+        "shipping_source": "https://www.petsonline.nl/nl/service/shipping-returns/",
+        "shipping_note": "Standaard DPD-pakket aan huis. Een brievenbuszending kan goedkoper zijn als de winkel de verpakking daarvoor accepteert.",
+        "shipping_unknown_at_eur": 59,
+        "match": {
+          "adapter": "single",
+          "sku": "PAC19-14089",
+          "label": "Petsafe Schuimfilter voor Drinkwell Drinkfontein",
+          "gtin": "0729849140899"
+        }
+      },
+      {
+        "shop": "Dierapotheker",
+        "url": "https://www.dierapotheker.nl/petsafe-drinkwell-pet-fountain-replacement-foam-filter-2-stuks/12453/",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 schuimfilters",
+        "price_eur": 6.95,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:09.383566+00:00",
+        "shipping_eur": 3.95,
+        "free_from_eur": 59,
+        "shipping_source": "https://www.dierapotheker.nl/verzending/",
+        "min_order_eur": 0,
+        "match": {
+          "adapter": "manual",
+          "sku": "12453",
+          "label": "PetSafe Drinkwell Pet Fountain Replacement Foam Filter 2 stuks | 12453"
+        }
+      },
+      {
+        "shop": "Staywell.nl",
+        "url": "https://www.staywell.nl/petsafe-foam-filter-voor-drinkfontein.html",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 schuimfilters",
+        "price_eur": 7.99,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:08.652943+00:00",
+        "shipping_eur": null,
+        "free_from_eur": 40,
+        "shipping_source": "https://www.staywell.nl/service/shipping-returns/",
+        "min_order_eur": 0,
+        "match": {
+          "adapter": "manual",
+          "sku": "PAC19-14089",
+          "label": "PetSafe Foam Filter voor drinkfontein",
+          "gtin": "0729849140899"
+        }
+      }
+    ],
+    "revised": "2026-12-02"
+  },
+  {
+    "slug": "trixie-flower-reservefilters",
+    "name": "TRIXIE Flower reservefilters 24447",
+    "brand": "TRIXIE",
+    "category": "Fonteinfilters",
+    "unit": "filter",
+    "plural": "filters",
+    "description": "Twee vierkante filters met een ronde opening voor de Flower-drinkfontein van twee liter. Op de fontein staat artikelnummer 24446 en op de bijpassende filterset 24447.",
+    "note": "Controleer het artikelnummer op de onderkant van de fontein. TRIXIE verkoopt ook filters met andere vormen voor andere modellen.",
+    "interval_days": null,
+    "devices": [
+      {
+        "slug": "trixie-drinkfontein-flower-2l",
+        "name": "TRIXIE Drinkfontein Flower 2 l wit/grijs"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.trixie.de/nl/producten/hond/bakken-en-drinkbakken/drinkfonteinen/drinkfontein-flower-1001435601-1001441144?itemNo=24446",
+        "label": "TRIXIE · Flower 24446 met passend reservefilter 24447"
+      },
+      {
+        "url": "https://backend.trixie.de/en-us/public/pdf/download/680701/",
+        "label": "TRIXIE · handleiding van de Flower"
+      },
+      {
+        "url": "https://petsgifts.nl/product/trixie-reserve-filter-voor-drinkfontein-24446-2-st/",
+        "label": "Pets Gifts · twee filters, barcode en apparaatreferentie"
+      }
+    ],
+    "offers": [
+      {
+        "shop": "Dierenwinkel René van der Westen",
+        "url": "https://www.renevanderwesten.nl/shop/trixie-waterfontein-filters/",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 filters",
+        "price_eur": 1.59,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T08:02:42.616398+00:00",
+        "shipping_eur": 5.95,
+        "free_from_eur": 50,
+        "shipping_source": "https://www.renevanderwesten.nl/klantenservice/verzenden-bezorgen/",
+        "min_order_eur": 0,
+        "shipping_unknown_at_eur": 15,
+        "shipping_tiers": [
+          {
+            "from_eur": 0,
+            "shipping_eur": 5.95
+          },
+          {
+            "from_eur": 15.01,
+            "shipping_eur": 3.95
+          },
+          {
+            "from_eur": 50,
+            "shipping_eur": 0
+          }
+        ],
+        "match": {
+          "adapter": "single",
+          "sku": "210000024349",
+          "label": "Trixie Waterfontein Filters",
+          "gtin": "4011905244471"
+        }
+      },
+      {
+        "shop": "Pips",
+        "url": "https://www.pips.nl/trixie-reserve-filter-voor-drinkfontein-24446",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 filters",
+        "price_eur": 1.59,
+        "stock": "out_of_stock",
+        "checked_at": "2026-12-02T08:02:42.742473+00:00",
+        "shipping_eur": 6.95,
+        "free_from_eur": 59.01,
+        "shipping_source": "https://www.pips.nl/trixie-reserve-filter-voor-drinkfontein-24446",
+        "min_order_eur": 0,
+        "match": {
+          "adapter": "single",
+          "sku": "411917",
+          "label": "Trixie Reserve filter voor drinkfontein 24446",
+          "gtin": "4011905244471"
+        }
+      },
+      {
+        "shop": "Linda's Dierplaza",
+        "url": "https://www.lindasdierplaza.nl/product/13196279/trixie-reserve-filters-voor-de-drinkfontein-flower-2st",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 filters",
+        "price_eur": 1.59,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T08:28:37.919356+00:00",
+        "min_order_eur": 0,
+        "shipping_eur": null,
+        "free_from_eur": null,
+        "shipping_source": "https://www.lindasdierplaza.nl/levertijd-verzendkosten",
+        "shipping_note": "Bezorgkosten hangen af van gewicht, afleveradres en vervoerder. De winkel berekent het tarief bij afrekenen.",
+        "match": {
+          "adapter": "manual",
+          "sku": "0001503104",
+          "gtin": "4011905244471",
+          "variant": "44835559",
+          "label": "Trixie Reserve filters voor de drinkfontein Flower 2st"
+        }
+      }
+    ],
+    "revised": "2026-12-02"
+  },
+  {
+    "slug": "whisker-litter-robot-4-koolstoffilters",
+    "name": "Whisker Litter-Robot 4 koolstoffilters",
+    "brand": "Whisker",
+    "category": "Geurfilters",
+    "unit": "koolstoffilter",
+    "plural": "koolstoffilters",
+    "description": "De zes gebogen filters bevatten actieve kool. Per keer gaat er één onder de trommel van de Litter-Robot 4, boven de afgesloten afvallade.",
+    "note": "Whisker adviseert maandelijks vervangen. Hoe snel een filter verzadigd raakt, hangt af van het gebruik van de kattenbak.",
+    "interval_days": 30,
+    "devices": [
+      {
+        "slug": "whisker-litter-robot-4",
+        "name": "Whisker Litter-Robot 4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.litter-robot.com/eu/litter-robot-4-carbon-filters-6pk.html",
+        "label": "Whisker · zes filters voor de Litter-Robot 4 en maandelijks onderhoud"
+      },
+      {
+        "url": "https://www.sbsupply.nl/litter-robot-4-carbon-filters-6-stuks",
+        "label": "SB Supply · barcode en Europese verpakking"
+      }
+    ],
+    "offers": [
+      {
+        "shop": "SB Supply",
+        "url": "https://www.sbsupply.nl/litter-robot-4-carbon-filters-6-stuks",
+        "pack": 6,
+        "measure": 6,
+        "pack_label": "6 koolstoffilters",
+        "price_eur": 40.0,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:09.351492+00:00",
+        "min_order_eur": 0,
+        "shipping_eur": 3.99,
+        "free_from_eur": 49.01,
+        "shipping_source": "https://www.sbsupply.nl/klantenservice",
+        "shipping_unknown_at_eur": 49,
+        "match": {
+          "adapter": "single",
+          "sku": "SBZ476",
+          "label": "Litter Robot 4 Carbon Filters 6 stuks",
+          "gtin": "0810034229991"
+        }
+      },
+      {
+        "shop": "Pets Place",
+        "url": "https://www.petsplace.nl/litter-robot-vervang-carbonfilter-litter-robot-4-kattenbakaccessoires-810034229991-pps",
+        "pack": 6,
+        "measure": 6,
+        "pack_label": "6 koolstoffilters",
+        "price_eur": 49.0,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T08:02:42.588094+00:00",
+        "min_order_eur": 0,
+        "shipping_eur": 4.99,
+        "free_from_eur": 39,
+        "shipping_source": "https://www.petsplace.nl/bezorgen",
+        "match": {
+          "adapter": "single",
+          "sku": "40535134",
+          "label": "Litter Robot Lr Carbonfilter Litter Robot 4 - Kattenbakaccessoires - 6 stuks",
+          "gtin": "810034229991"
+        }
+      },
+      {
+        "shop": "Whisker EU",
+        "url": "https://www.litter-robot.com/eu/litter-robot-4-carbon-filters.html",
+        "pack": 6,
+        "measure": 6,
+        "pack_label": "6 koolstoffilters",
+        "price_eur": 40.0,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:08.213834+00:00",
+        "shipping_eur": 25,
+        "free_from_eur": 49,
+        "shipping_source": "https://www.litter-robot.com/eu/faq.html",
+        "min_order_eur": 0,
+        "match": {
+          "adapter": "manual",
+          "sku": "LR4-6000-6PK",
+          "label": "Litter-Robot Carbon Filters (6pk)"
+        }
+      }
+    ],
+    "revised": "2026-12-02"
+  },
+  {
+    "slug": "closer-pets-mibowl-rvs-inzetbakjes",
+    "name": "Closer Pets MiBowl roestvrijstalen inzetbakjes",
+    "brand": "Closer Pets",
+    "category": "Voerbakjes",
+    "unit": "inzetbakje",
+    "plural": "inzetbakjes",
+    "description": "De CP504-set bevat twee roestvrijstalen inzetbakjes voor de MiBowl. Elk bakje zakt in de bestaande kom. De omgevouwen bovenrand is glad en de bakjes kunnen in de vaatwasser.",
+    "note": "De productpagina biedt ook één los bakje aan. De vergeleken verpakking met artikelnummer CP504 bevat er twee.",
+    "interval_days": null,
+    "devices": [
+      {
+        "slug": "closer-pets-mibowl-cp500",
+        "name": "Closer Pets MiBowl CP500"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://closerpets.eu/products/stainless-steel-inserts-x-2-for-closer-pets-mibowl-automatic-microchip-pet-feeder-cp504",
+        "label": "Closer Pets · MiBowl-inzetbakjes, materiaal en varianten"
+      }
+    ],
+    "offers": [
+      {
+        "shop": "Closer Pets EU",
+        "url": "https://closerpets.eu/products/stainless-steel-inserts-x-2-for-closer-pets-mibowl-automatic-microchip-pet-feeder-cp504?variant=57865689071948",
+        "pack": 2,
+        "measure": 2,
+        "pack_label": "2 inzetbakjes",
+        "price_eur": 33.0,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:10.227018+00:00",
+        "min_order_eur": 0,
+        "shipping_eur": null,
+        "free_from_eur": null,
+        "shipping_source": "https://closerpets.eu/pages/delivery-returns",
+        "shipping_note": "Levert op het Nederlandse vasteland. Tarief wordt bij het afrekenen bepaald.",
+        "match": {
+          "adapter": "shopify",
+          "sku": "CP504",
+          "label": "2 Pack",
+          "gtin": "035368901898",
+          "variant": "57865689071948"
+        }
+      }
+    ],
+    "revised": "2026-12-02"
+  },
+  {
+    "slug": "cat-mate-c500-rvs-inzetbakjes",
+    "name": "Cat Mate C500 roestvrijstalen inzetbakjes",
+    "brand": "Cat Mate",
+    "category": "Voerbakjes",
+    "unit": "inzetbakje",
+    "plural": "inzetbakjes",
+    "description": "Vijf roestvrijstalen schaaltjes volgen de vorm van de vijf maaltijdvakken in de C500. Je kunt een schaaltje uitnemen om het af te wassen of in de vaatwasser te zetten. De fabrikant noemt de set onderdeel 464.",
+    "note": "De afgeronde schaaltjes zijn geschikt voor natvoer en brokken. Vergelijk bij een bestelling artikelnummer 464 en de vijfdelige uitvoering.",
+    "interval_days": null,
+    "devices": [
+      {
+        "slug": "cat-mate-c500-wit",
+        "name": "Cat Mate C500 wit"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://closerpets.eu/products/closer-pets-stainless-steel-inserts-x-5-for-five-meal-automatic-pet-feeders-bowls-only",
+        "label": "Closer Pets · set van vijf voor de Cat Mate C500"
+      }
+    ],
+    "offers": [
+      {
+        "shop": "Closer Pets EU",
+        "url": "https://closerpets.eu/products/closer-pets-stainless-steel-inserts-x-5-for-five-meal-automatic-pet-feeders-bowls-only?variant=43057886691520",
+        "pack": 5,
+        "measure": 5,
+        "pack_label": "5 inzetbakjes",
+        "price_eur": 38.0,
+        "stock": "in_stock",
+        "checked_at": "2026-12-02T07:56:10.021244+00:00",
+        "min_order_eur": 0,
+        "shipping_eur": null,
+        "free_from_eur": null,
+        "shipping_source": "https://closerpets.eu/pages/delivery-returns",
+        "shipping_note": "Levert op het Nederlandse vasteland. Tarief wordt bij het afrekenen bepaald.",
+        "match": {
+          "adapter": "shopify",
+          "sku": "464",
+          "label": "Default Title",
+          "gtin": "035368901010",
+          "variant": "43057886691520"
+        }
+      }
+    ],
+    "revised": "2026-12-02"
   }
 ]

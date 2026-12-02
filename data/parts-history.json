@@ -2928,5 +2928,314 @@
       "gtin": "679562707100",
       "shop_sku": "461927.7"
     }
+  ],
+  "district-70-wabi-sabi-filters": [
+    {
+      "key": "[\"Intratuin\",\"19241619\",3,3,\"filter\"]",
+      "shop": "Intratuin",
+      "url": "https://www.intratuin.nl/district-70-drinkfontein-filter-wabi-sabi-3-stuks.html",
+      "units": 3,
+      "measure": 3,
+      "unit": "filter",
+      "pack_label": "3 filters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:09.320Z",
+          "price_eur": 13.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "8717202619054",
+      "shop_sku": "19241619"
+    },
+    {
+      "key": "[\"District 70\",\"57131076256128\",3,3,\"filter\"]",
+      "shop": "District 70",
+      "url": "https://www.district70.eu/products/wabi-sabi-filters?variant=57131076256128",
+      "units": 3,
+      "measure": 3,
+      "unit": "filter",
+      "pack_label": "3 filters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:08.644Z",
+          "price_eur": 13.95,
+          "delivered_eur": 18.9,
+          "stock": "out_of_stock"
+        }
+      ],
+      "gtin": "8717202619054",
+      "shop_sku": "8924"
+    },
+    {
+      "key": "[\"Dierenwinkel René van der Westen\",\"210000031791\",3,3,\"filter\"]",
+      "shop": "Dierenwinkel René van der Westen",
+      "url": "https://www.renevanderwesten.nl/shop/district70-waterfontein-wabi-sabi-filters/",
+      "units": 3,
+      "measure": 3,
+      "unit": "filter",
+      "pack_label": "3 filters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:08.228Z",
+          "price_eur": 13.95,
+          "delivered_eur": 19.9,
+          "stock": "out_of_stock"
+        }
+      ],
+      "gtin": "8717202619054",
+      "shop_sku": "210000031791"
+    }
+  ],
+  "petsafe-drinkwell-schuimfilters": [
+    {
+      "key": "[\"PetSafe Nederland\",\"PAC19-14089\",2,2,\"schuimfilter\"]",
+      "shop": "PetSafe Nederland",
+      "url": "https://www.petsafe.com/nl/p/drinkwell-vervangende-foam-filters/PAC19-14089/",
+      "units": 2,
+      "measure": 2,
+      "unit": "schuimfilter",
+      "pack_label": "2 schuimfilters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:08.667Z",
+          "price_eur": 6.99,
+          "delivered_eur": 14.98,
+          "stock": "in_stock"
+        }
+      ],
+      "shop_sku": "PAC19-14089"
+    },
+    {
+      "key": "[\"Petsonline\",\"PAC19-14089\",2,2,\"schuimfilter\"]",
+      "shop": "Petsonline",
+      "url": "https://www.petsonline.nl/nl/petsafe-schuimfilter-voor-drinkwell-drinkfontein.html",
+      "units": 2,
+      "measure": 2,
+      "unit": "schuimfilter",
+      "pack_label": "2 schuimfilters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:08.984Z",
+          "price_eur": 7.99,
+          "delivered_eur": 13.94,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "0729849140899",
+      "shop_sku": "PAC19-14089"
+    },
+    {
+      "key": "[\"Dierapotheker\",\"12453\",2,2,\"schuimfilter\"]",
+      "shop": "Dierapotheker",
+      "url": "https://www.dierapotheker.nl/petsafe-drinkwell-pet-fountain-replacement-foam-filter-2-stuks/12453/",
+      "units": 2,
+      "measure": 2,
+      "unit": "schuimfilter",
+      "pack_label": "2 schuimfilters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:09.383Z",
+          "price_eur": 6.95,
+          "delivered_eur": 10.9,
+          "stock": "in_stock"
+        }
+      ],
+      "shop_sku": "12453"
+    },
+    {
+      "key": "[\"Staywell.nl\",\"PAC19-14089\",2,2,\"schuimfilter\"]",
+      "shop": "Staywell.nl",
+      "url": "https://www.staywell.nl/petsafe-foam-filter-voor-drinkfontein.html",
+      "units": 2,
+      "measure": 2,
+      "unit": "schuimfilter",
+      "pack_label": "2 schuimfilters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:08.652Z",
+          "price_eur": 7.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "0729849140899",
+      "shop_sku": "PAC19-14089"
+    }
+  ],
+  "trixie-flower-reservefilters": [
+    {
+      "key": "[\"Dierenwinkel René van der Westen\",\"210000024349\",2,2,\"filter\"]",
+      "shop": "Dierenwinkel René van der Westen",
+      "url": "https://www.renevanderwesten.nl/shop/trixie-waterfontein-filters/",
+      "units": 2,
+      "measure": 2,
+      "unit": "filter",
+      "pack_label": "2 filters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T08:02:42.616Z",
+          "price_eur": 1.59,
+          "delivered_eur": 7.54,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "4011905244471",
+      "shop_sku": "210000024349"
+    },
+    {
+      "key": "[\"Pips\",\"411917\",2,2,\"filter\"]",
+      "shop": "Pips",
+      "url": "https://www.pips.nl/trixie-reserve-filter-voor-drinkfontein-24446",
+      "units": 2,
+      "measure": 2,
+      "unit": "filter",
+      "pack_label": "2 filters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T08:02:42.742Z",
+          "price_eur": 1.59,
+          "delivered_eur": 8.54,
+          "stock": "out_of_stock"
+        }
+      ],
+      "gtin": "4011905244471",
+      "shop_sku": "411917"
+    },
+    {
+      "key": "[\"Linda's Dierplaza\",\"44835559\",2,2,\"filter\"]",
+      "shop": "Linda's Dierplaza",
+      "url": "https://www.lindasdierplaza.nl/product/13196279/trixie-reserve-filters-voor-de-drinkfontein-flower-2st",
+      "units": 2,
+      "measure": 2,
+      "unit": "filter",
+      "pack_label": "2 filters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T08:28:37.919Z",
+          "price_eur": 1.59,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "4011905244471",
+      "shop_sku": "0001503104"
+    }
+  ],
+  "whisker-litter-robot-4-koolstoffilters": [
+    {
+      "key": "[\"SB Supply\",\"SBZ476\",6,6,\"koolstoffilter\"]",
+      "shop": "SB Supply",
+      "url": "https://www.sbsupply.nl/litter-robot-4-carbon-filters-6-stuks",
+      "units": 6,
+      "measure": 6,
+      "unit": "koolstoffilter",
+      "pack_label": "6 koolstoffilters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:09.351Z",
+          "price_eur": 40,
+          "delivered_eur": 43.99,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "0810034229991",
+      "shop_sku": "SBZ476"
+    },
+    {
+      "key": "[\"Pets Place\",\"40535134\",6,6,\"koolstoffilter\"]",
+      "shop": "Pets Place",
+      "url": "https://www.petsplace.nl/litter-robot-vervang-carbonfilter-litter-robot-4-kattenbakaccessoires-810034229991-pps",
+      "units": 6,
+      "measure": 6,
+      "unit": "koolstoffilter",
+      "pack_label": "6 koolstoffilters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T08:02:42.588Z",
+          "price_eur": 49,
+          "delivered_eur": 49,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "810034229991",
+      "shop_sku": "40535134"
+    },
+    {
+      "key": "[\"Whisker EU\",\"LR4-6000-6PK\",6,6,\"koolstoffilter\"]",
+      "shop": "Whisker EU",
+      "url": "https://www.litter-robot.com/eu/litter-robot-4-carbon-filters.html",
+      "units": 6,
+      "measure": 6,
+      "unit": "koolstoffilter",
+      "pack_label": "6 koolstoffilters",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:08.213Z",
+          "price_eur": 40,
+          "delivered_eur": 65,
+          "stock": "in_stock"
+        }
+      ],
+      "shop_sku": "LR4-6000-6PK"
+    }
+  ],
+  "closer-pets-mibowl-rvs-inzetbakjes": [
+    {
+      "key": "[\"Closer Pets EU\",\"57865689071948\",2,2,\"inzetbakje\"]",
+      "shop": "Closer Pets EU",
+      "url": "https://closerpets.eu/products/stainless-steel-inserts-x-2-for-closer-pets-mibowl-automatic-microchip-pet-feeder-cp504?variant=57865689071948",
+      "units": 2,
+      "measure": 2,
+      "unit": "inzetbakje",
+      "pack_label": "2 inzetbakjes",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:10.227Z",
+          "price_eur": 33,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "035368901898",
+      "shop_sku": "CP504"
+    }
+  ],
+  "cat-mate-c500-rvs-inzetbakjes": [
+    {
+      "key": "[\"Closer Pets EU\",\"43057886691520\",5,5,\"inzetbakje\"]",
+      "shop": "Closer Pets EU",
+      "url": "https://closerpets.eu/products/closer-pets-stainless-steel-inserts-x-5-for-five-meal-automatic-pet-feeders-bowls-only?variant=43057886691520",
+      "units": 5,
+      "measure": 5,
+      "unit": "inzetbakje",
+      "pack_label": "5 inzetbakjes",
+      "points": [
+        {
+          "day": "2026-12-02",
+          "checked_at": "2026-12-02T07:56:10.021Z",
+          "price_eur": 38,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        }
+      ],
+      "gtin": "035368901010",
+      "shop_sku": "464"
+    }
   ]
 }
