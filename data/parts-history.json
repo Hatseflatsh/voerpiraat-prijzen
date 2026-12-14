@@ -141,6 +141,13 @@
           "price_eur": 8.99,
           "delivered_eur": 13.98,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:28.671Z",
+          "price_eur": 8.99,
+          "delivered_eur": 13.98,
+          "stock": "in_stock"
         }
       ],
       "gtin": "022517437216",
@@ -287,6 +294,13 @@
           "price_eur": 16.19,
           "delivered_eur": 21.18,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:28.671Z",
+          "price_eur": 16.19,
+          "delivered_eur": 21.18,
+          "stock": "in_stock"
         }
       ],
       "gtin": "022517437223",
@@ -423,6 +437,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:20.620Z",
+          "price_eur": 11.29,
+          "delivered_eur": 16.28,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:27.264Z",
           "price_eur": 11.29,
           "delivered_eur": 16.28,
           "stock": "in_stock"
@@ -608,6 +629,13 @@
           "price_eur": 25.9,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:27.100Z",
+          "price_eur": 25.9,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "shop_sku": "48532562313451"
@@ -764,6 +792,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:20.645Z",
+          "price_eur": 15.9,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:27.100Z",
           "price_eur": 15.9,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -928,6 +963,13 @@
           "price_eur": 19.99,
           "delivered_eur": 23.98,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:28.324Z",
+          "price_eur": 19.99,
+          "delivered_eur": 23.98,
+          "stock": "in_stock"
         }
       ],
       "gtin": "6972884750002",
@@ -1085,6 +1127,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:25.410Z",
+          "price_eur": 24.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:31.723Z",
           "price_eur": 24.99,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -1250,6 +1299,13 @@
           "price_eur": 36.45,
           "delivered_eur": 41.4,
           "stock": "out_of_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:33.148Z",
+          "price_eur": 36.45,
+          "delivered_eur": 41.4,
+          "stock": "out_of_stock"
         }
       ],
       "gtin": "0810157860651",
@@ -1412,6 +1468,13 @@
           "price_eur": 10.7,
           "delivered_eur": null,
           "stock": "out_of_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:34.285Z",
+          "price_eur": 10.7,
+          "delivered_eur": null,
+          "stock": "out_of_stock"
         }
       ],
       "gtin": "6973293800630",
@@ -1569,6 +1632,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:28.244Z",
+          "price_eur": 12.5,
+          "delivered_eur": 20.45,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:34.443Z",
           "price_eur": 12.5,
           "delivered_eur": 20.45,
           "stock": "in_stock"
@@ -1734,6 +1804,13 @@
           "price_eur": 24.99,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:32.843Z",
+          "price_eur": 24.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "6972884750934",
@@ -1891,6 +1968,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:26.746Z",
+          "price_eur": 28.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:32.843Z",
           "price_eur": 28.99,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -2055,6 +2139,13 @@
           "price_eur": 34.99,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:34.173Z",
+          "price_eur": 34.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "5060180394622",
@@ -2198,6 +2289,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:24.230Z",
+          "price_eur": 29.99,
+          "delivered_eur": 34.98,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:30.761Z",
           "price_eur": 29.99,
           "delivered_eur": 34.98,
           "stock": "in_stock"
@@ -2346,6 +2444,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:26.501Z",
+          "price_eur": 12.99,
+          "delivered_eur": 17.98,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:31.444Z",
           "price_eur": 12.99,
           "delivered_eur": 17.98,
           "stock": "in_stock"
@@ -2506,6 +2611,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:27.754Z",
+          "price_eur": 19.2,
+          "delivered_eur": 24.15,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:35.502Z",
           "price_eur": 19.2,
           "delivered_eur": 24.15,
           "stock": "in_stock"
@@ -2750,6 +2862,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:21.537Z",
+          "price_eur": 3.19,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:28.360Z",
           "price_eur": 3.19,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -2998,6 +3117,13 @@
           "price_eur": 10.99,
           "delivered_eur": 15.98,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:38.577Z",
+          "price_eur": 10.99,
+          "delivered_eur": 15.98,
+          "stock": "in_stock"
         }
       ],
       "gtin": "022517437551",
@@ -3139,6 +3265,13 @@
           "price_eur": 21.99,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:38.305Z",
+          "price_eur": 21.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "035368009587",
@@ -3275,6 +3408,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:29.391Z",
+          "price_eur": 9.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:35.122Z",
           "price_eur": 9.99,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -3419,6 +3559,13 @@
           "price_eur": 8.99,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:36.092Z",
+          "price_eur": 8.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "0035368409004",
@@ -3555,6 +3702,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:33.018Z",
+          "price_eur": 21.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:39.040Z",
           "price_eur": 21.99,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -3699,6 +3853,13 @@
           "price_eur": 20.5,
           "delivered_eur": 25.45,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:36.649Z",
+          "price_eur": 20.5,
+          "delivered_eur": 25.45,
+          "stock": "in_stock"
         }
       ],
       "gtin": "6975069302959",
@@ -3835,6 +3996,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:29.243Z",
+          "price_eur": 25.99,
+          "delivered_eur": 33.94,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:35.239Z",
           "price_eur": 25.99,
           "delivered_eur": 33.94,
           "stock": "in_stock"
@@ -3979,6 +4147,13 @@
           "price_eur": 14.5,
           "delivered_eur": 19.45,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:39.129Z",
+          "price_eur": 14.5,
+          "delivered_eur": 19.45,
+          "stock": "in_stock"
         }
       ],
       "gtin": "022517448359",
@@ -4115,6 +4290,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:32.773Z",
+          "price_eur": 19.95,
+          "delivered_eur": 25.9,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:40.404Z",
           "price_eur": 19.95,
           "delivered_eur": 25.9,
           "stock": "in_stock"
@@ -4259,6 +4441,13 @@
           "price_eur": 9.8,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:37.827Z",
+          "price_eur": 9.8,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "0022517437384",
@@ -4374,6 +4563,13 @@
         {
           "day": "2026-12-12",
           "checked_at": "2026-12-12T19:50:35.660Z",
+          "price_eur": 10.79,
+          "delivered_eur": 15.78,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:32.132Z",
           "price_eur": 10.79,
           "delivered_eur": 15.78,
           "stock": "in_stock"
@@ -4518,6 +4714,13 @@
           "price_eur": 12.95,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:37.019Z",
+          "price_eur": 12.95,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "035368003394",
@@ -4654,6 +4857,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:32.954Z",
+          "price_eur": 10.5,
+          "delivered_eur": 15.45,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:40.720Z",
           "price_eur": 10.5,
           "delivered_eur": 15.45,
           "stock": "in_stock"
@@ -4796,6 +5006,13 @@
           "price_eur": 5,
           "delivered_eur": null,
           "stock": "out_of_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:39.749Z",
+          "price_eur": 5,
+          "delivered_eur": null,
+          "stock": "out_of_stock"
         }
       ],
       "gtin": "035368003394",
@@ -4932,6 +5149,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:34.824Z",
+          "price_eur": 17.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:40.458Z",
           "price_eur": 17.99,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -5131,6 +5355,13 @@
           "price_eur": 4.99,
           "delivered_eur": 11.94,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:41.726Z",
+          "price_eur": 4.99,
+          "delivered_eur": 11.94,
+          "stock": "in_stock"
         }
       ],
       "gtin": "4053032005594",
@@ -5268,6 +5499,13 @@
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:23.561Z",
           "price_eur": 4.69,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:30.510Z",
+          "price_eur": 4.99,
           "delivered_eur": null,
           "stock": "in_stock"
         }
@@ -5411,6 +5649,13 @@
           "price_eur": 12.95,
           "delivered_eur": 19.9,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:42.709Z",
+          "price_eur": 12.95,
+          "delivered_eur": 19.9,
+          "stock": "in_stock"
         }
       ],
       "gtin": "729849143562",
@@ -5547,6 +5792,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:33.798Z",
+          "price_eur": 13.99,
+          "delivered_eur": 21.98,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:41.513Z",
           "price_eur": 13.99,
           "delivered_eur": 21.98,
           "stock": "in_stock"
@@ -5690,6 +5942,13 @@
           "price_eur": 9.95,
           "delivered_eur": 16.9,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:43.668Z",
+          "price_eur": 9.95,
+          "delivered_eur": 16.9,
+          "stock": "in_stock"
         }
       ],
       "gtin": "679562707100",
@@ -5826,6 +6085,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:35.401Z",
+          "price_eur": 13.99,
+          "delivered_eur": 19.94,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:42.940Z",
           "price_eur": 13.99,
           "delivered_eur": 19.94,
           "stock": "in_stock"
@@ -5968,6 +6234,13 @@
           "price_eur": 7.19,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:31.507Z",
+          "price_eur": 7.19,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "679562707100",
@@ -6064,6 +6337,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:36.097Z",
+          "price_eur": 13.99,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:44.630Z",
           "price_eur": 13.99,
           "delivered_eur": null,
           "stock": "in_stock"
@@ -6164,6 +6444,13 @@
           "price_eur": 13.95,
           "delivered_eur": 18.9,
           "stock": "out_of_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:44.530Z",
+          "price_eur": 13.95,
+          "delivered_eur": 18.9,
+          "stock": "out_of_stock"
         }
       ],
       "gtin": "8717202619054",
@@ -6258,6 +6545,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:38.004Z",
+          "price_eur": 13.95,
+          "delivered_eur": 19.9,
+          "stock": "out_of_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:45.685Z",
           "price_eur": 13.95,
           "delivered_eur": 19.9,
           "stock": "out_of_stock"
@@ -6360,6 +6654,13 @@
           "price_eur": 6.99,
           "delivered_eur": 14.98,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:42.373Z",
+          "price_eur": 6.99,
+          "delivered_eur": 14.98,
+          "stock": "in_stock"
         }
       ],
       "shop_sku": "PAC19-14089"
@@ -6453,6 +6754,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:36.510Z",
+          "price_eur": 7.99,
+          "delivered_eur": 13.94,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:43.879Z",
           "price_eur": 7.99,
           "delivered_eur": 13.94,
           "stock": "in_stock"
@@ -6594,6 +6902,13 @@
           "price_eur": 1.59,
           "delivered_eur": 7.54,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:46.477Z",
+          "price_eur": 1.59,
+          "delivered_eur": 7.54,
+          "stock": "in_stock"
         }
       ],
       "gtin": "4011905244471",
@@ -6688,6 +7003,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:37.862Z",
+          "price_eur": 1.59,
+          "delivered_eur": 8.54,
+          "stock": "out_of_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:45.815Z",
           "price_eur": 1.59,
           "delivered_eur": 8.54,
           "stock": "out_of_stock"
@@ -6810,6 +7132,13 @@
           "price_eur": 40,
           "delivered_eur": 43.99,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:30.490Z",
+          "price_eur": 40,
+          "delivered_eur": 43.99,
+          "stock": "in_stock"
         }
       ],
       "gtin": "0810034229991",
@@ -6890,6 +7219,13 @@
         {
           "day": "2026-12-12",
           "checked_at": "2026-12-12T19:50:36.355Z",
+          "price_eur": 49,
+          "delivered_eur": 49,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:32.813Z",
           "price_eur": 49,
           "delivered_eur": 49,
           "stock": "in_stock"
@@ -7011,6 +7347,13 @@
           "price_eur": 33,
           "delivered_eur": null,
           "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:41.226Z",
+          "price_eur": 33,
+          "delivered_eur": null,
+          "stock": "in_stock"
         }
       ],
       "gtin": "035368901898",
@@ -7107,6 +7450,13 @@
         {
           "day": "2026-12-13",
           "checked_at": "2026-12-13T19:16:36.618Z",
+          "price_eur": 38,
+          "delivered_eur": null,
+          "stock": "in_stock"
+        },
+        {
+          "day": "2026-12-14",
+          "checked_at": "2026-12-14T21:11:41.967Z",
           "price_eur": 38,
           "delivered_eur": null,
           "stock": "in_stock"
